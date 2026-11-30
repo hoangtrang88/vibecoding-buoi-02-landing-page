@@ -1,0 +1,1 @@
+- Thay đổi màu chữ sang màu đỏ trong header của landing page
